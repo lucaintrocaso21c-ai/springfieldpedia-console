@@ -259,8 +259,45 @@
   "volume_stimato": "MEDIO-BASSO: 'piccolo aiutante di babbo natale (simpson)' +90/100% in crescita su Trends sotto 'simpson natale'."
  },
  {
-  "data": "2026-11-29",
-  "ora": "10:00",
+  "data": "2026-11-30",
+  "ora": "18:00",
+  "tipo": "Video",
+  "formato": "Lungo (≥8:00)",
+  "titolo": "La morte di Maude Flanders: come i Simpson hanno cambiato Ned",
+  "video": "L28",
+  "episodi": "S11E01 – Alone Again, Natura-Diddily (da verificare)",
+  "keyword_principale": "maude flanders simpson",
+  "keyword_secondarie": [
+   "morte maude flanders",
+   "ned flanders maude"
+  ],
+  "evidenza": "Mediana 81/g, 0 recenti. Collegato al lungo su Ned (L11).",
+  "fonte_idea": "Keyword",
+  "stato": "Caricato (programmato/pubblicato)",
+  "settimana": 7,
+  "durata": "9:18",
+  "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip",
+  "note": "Anticipato a oggi (decisione utente 2026-11-30). https://youtu.be/4Yvk5Gvl1AM"
+ },
+ {
+  "data": "2026-12-01",
+  "ora": "18:00",
+  "tipo": "Short",
+  "formato": "Short 20–59 s",
+  "titolo": "Maude Flanders: l'ultima scena",
+  "video": "S34",
+  "episodi": null,
+  "keyword_principale": "maude flanders simpson",
+  "keyword_secondarie": [],
+  "derivato_da": "L28",
+  "stato": "Da fare",
+  "settimana": 7,
+  "durata": "20–59 s",
+  "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
+ },
+ {
+  "data": "2026-12-02",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Santa's Little Helper: perché il numero otto vince a 99 a 1",
@@ -275,7 +312,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-11-30",
+  "data": "2026-12-03",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -295,7 +332,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-01",
+  "data": "2026-12-04",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -311,8 +348,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-02",
-  "ora": "18:00",
+  "data": "2026-12-05",
+  "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Il blackout dei Simpson: cosa hanno davvero previsto",
@@ -331,8 +368,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-03",
-  "ora": "18:00",
+  "data": "2026-12-06",
+  "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Il blackout dei Simpson: la scena che circola online",
@@ -347,7 +384,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -367,8 +404,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-05",
-  "ora": "10:00",
+  "data": "2026-12-08",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Perché tutti odiano Lisa? La scena che lo spiega",
@@ -383,8 +420,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-06",
-  "ora": "10:00",
+  "data": "2026-12-09",
+  "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "I Simpson in Italia: i Simpson odiano gli italiani?",
@@ -404,7 +441,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-07",
+  "data": "2026-12-10",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -420,7 +457,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-08",
+  "data": "2026-12-11",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -440,8 +477,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-09",
-  "ora": "18:00",
+  "data": "2026-12-12",
+  "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Homer ricco: la volta che ha perso tutto in un minuto",
@@ -456,8 +493,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-10",
-  "ora": "18:00",
+  "data": "2026-12-13",
+  "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Michael Jackson nei Simpson: perché l’episodio è stato ritirato",
@@ -476,7 +513,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -492,8 +529,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-12",
-  "ora": "10:00",
+  "data": "2026-12-15",
+  "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Tutti gli episodi di Natale dei Simpson: la classifica",
@@ -512,8 +549,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-13",
-  "ora": "10:00",
+  "data": "2026-12-16",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Il miglior Natale dei Simpson (secondo me)",
@@ -528,7 +565,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-14",
+  "data": "2026-12-17",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -548,7 +585,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-15",
+  "data": "2026-12-18",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -564,8 +601,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-16",
-  "ora": "18:00",
+  "data": "2026-12-19",
+  "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "La croce che cade: la scena dei Simpson che ha fatto discutere",
@@ -584,8 +621,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-17",
-  "ora": "18:00",
+  "data": "2026-12-20",
+  "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "La croce che cade: cosa succede davvero nella scena",
@@ -600,7 +637,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-18",
+  "data": "2026-12-21",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -620,8 +657,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-19",
-  "ora": "10:00",
+  "data": "2026-12-22",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Il cattivo dei Simpson più sottovalutato",
@@ -636,8 +673,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-20",
-  "ora": "10:00",
+  "data": "2026-12-23",
+  "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Gli episodi dei Simpson censurati o ritirati: quali sono e perché",
@@ -656,7 +693,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-21",
+  "data": "2026-12-24",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -672,7 +709,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-22",
+  "data": "2026-12-25",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -693,8 +730,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-23",
-  "ora": "18:00",
+  "data": "2026-12-26",
+  "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "La previsione dei Simpson che è falsa",
@@ -709,8 +746,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-24",
-  "ora": "18:00",
+  "data": "2026-12-27",
+  "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Il Natale dei Simpson: gli errori e le curiosità che non conoscevi",
@@ -729,7 +766,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-25",
+  "data": "2026-12-28",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -745,8 +782,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-26",
-  "ora": "10:00",
+  "data": "2026-12-29",
+  "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "I personaggi morti dei Simpson: chi è morto davvero e come",
@@ -765,8 +802,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-27",
-  "ora": "10:00",
+  "data": "2026-12-30",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Il personaggio dei Simpson morto che nessuno ricorda",
@@ -781,43 +818,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2026-12-28",
-  "ora": "18:00",
-  "tipo": "Video",
-  "formato": "Lungo (≥8:00)",
-  "titolo": "La morte di Maude Flanders: come i Simpson hanno cambiato Ned",
-  "video": "L28",
-  "episodi": "S11E01 – Alone Again, Natura-Diddily (da verificare)",
-  "keyword_principale": "maude flanders simpson",
-  "keyword_secondarie": [
-   "morte maude flanders",
-   "ned flanders maude"
-  ],
-  "evidenza": "Mediana 81/g, 0 recenti. Collegato al lungo su Ned (L11).",
-  "fonte_idea": "Keyword",
-  "stato": "Da fare",
-  "settimana": 7,
-  "durata": "8:30+",
-  "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
- },
- {
-  "data": "2026-12-29",
-  "ora": "18:00",
-  "tipo": "Short",
-  "formato": "Short 20–59 s",
-  "titolo": "Maude Flanders: l'ultima scena",
-  "video": "S34",
-  "episodi": null,
-  "keyword_principale": "maude flanders simpson",
-  "keyword_secondarie": [],
-  "derivato_da": "L28",
-  "stato": "Da fare",
-  "settimana": 7,
-  "durata": "20–59 s",
-  "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
- },
- {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -837,7 +838,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -853,8 +854,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-01",
-  "ora": "18:00",
+  "data": "2027-01-02",
+  "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Tutte le volte che Homer è andato completamente fuori di testa",
@@ -873,7 +874,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-02",
+  "data": "2027-01-03",
   "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -889,8 +890,8 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-03",
-  "ora": "10:00",
+  "data": "2027-01-04",
+  "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
   "titolo": "Il processo a Homer: è un buon padre?",
@@ -909,7 +910,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-04",
+  "data": "2027-01-05",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -925,7 +926,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-05",
+  "data": "2027-01-06",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -945,7 +946,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-06",
+  "data": "2027-01-07",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -961,7 +962,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-07",
+  "data": "2027-01-08",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -981,8 +982,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-08",
-  "ora": "18:00",
+  "data": "2027-01-09",
+  "ora": "10:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Ned Flanders ipocrita? La scena che divide",
@@ -997,7 +998,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-09",
+  "data": "2027-01-10",
   "ora": "10:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -1017,8 +1018,8 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-10",
-  "ora": "10:00",
+  "data": "2027-01-11",
+  "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
   "titolo": "Una curiosità sui Simpson che non conoscevi",
@@ -1033,7 +1034,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-11",
+  "data": "2027-01-12",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -1053,7 +1054,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-12",
+  "data": "2027-01-13",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
@@ -1069,7 +1070,7 @@
   "montaggio": "Grafiche in stile copertina, dritte, sotto la clip, testi brevi"
  },
  {
-  "data": "2027-01-13",
+  "data": "2027-01-14",
   "ora": "18:00",
   "tipo": "Video",
   "formato": "Lungo (≥8:00)",
@@ -1089,7 +1090,7 @@
   "montaggio": "Clip max 7 s consecutivi; battute originali complete; Nico solo a inizio capitolo e verdetto; nessuna grafica scritta sopra le clip"
  },
  {
-  "data": "2027-01-14",
+  "data": "2027-01-15",
   "ora": "18:00",
   "tipo": "Short",
   "formato": "Short 20–59 s",
